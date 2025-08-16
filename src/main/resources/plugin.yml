@@ -1,0 +1,8 @@
+name: CustomItems
+version: '0.1'
+main: me.jerry.customItems.CustomItems
+api-version: '1.21'
+commands:
+  givejerrysitems:
+    description: gives all custom items
+    permission: op
